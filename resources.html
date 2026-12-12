@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources — Department of MCT | DIU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="dept-brand">
+        <span class="dept-logo">MCT</span>
+        <span>
+          <span class="dept-title" data-i18n="dept_name">Department of MCT</span>
+          <span class="dept-sub" data-i18n="dept_sub">Daffodil International University</span>
+        </span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="academics.html" data-i18n="nav_academics">Academics</a>
+          <a href="events.html" data-i18n="nav_events">Events &amp; News</a>
+          <a href="resources.html" class="active" data-i18n="nav_resources">Resources</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-controls">
+          <button class="ctrl-btn" id="langToggle" type="button">বাংলা</button>
+          <button class="ctrl-btn" id="themeToggle" type="button" aria-pressed="false">☾ Dark</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Home</a> / <span data-i18n="nav_resources">Resources</span></div>
+        <h1 data-i18n="res_title">Student Resources &amp; Lab Manuals</h1>
+        <p class="lead" data-i18n="res_desc">Access course syllabi, lab guides, open-source tools, and departmental support links.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-row" role="tablist" aria-label="Filter resources">
+          <button class="filter-btn active" data-filter-btn="all" type="button">All Resources</button>
+          <button class="filter-btn" data-filter-btn="manual" type="button">Lab Manuals</button>
+          <button class="filter-btn" data-filter-btn="toolkit" type="button">Software &amp; SDKs</button>
+          <button class="filter-btn" data-filter-btn="guide" type="button">Student Guides</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-filter-item="manual">
+            <span class="tag">Lab Manual</span>
+            <h3>0613-228 Web Engineering Lab Guide</h3>
+            <p>Step-by-step instructions covering HTML5 semantics, CSS Grid, responsive breakpoints, Three.js, and accessibility.</p>
+          </article>
+          <article class="card" data-filter-item="toolkit">
+            <span class="tag">SDK · WebGL</span>
+            <h3>Three.js Starter Pack</h3>
+            <p>Pre-configured scene, PerspectiveCamera, lighting rig, and ResizeObserver boilerplate for 3D portfolios.</p>
+          </article>
+          <article class="card" data-filter-item="toolkit">
+            <span class="tag">3D Suite</span>
+            <h3>Blender 4.x &amp; Asset Export Guide</h3>
+            <p>Recommended glTF/GLB export settings, polygon budgets, and PBR texture compression for web deployment.</p>
+          </article>
+          <article class="card" data-filter-item="guide">
+            <span class="tag">Accessibility</span>
+            <h3>WCAG AA &amp; Bangla Web Typography</h3>
+            <p>Checklist for keyboard navigation, ARIA landmarks, Dark Mode contrast ratios, and Noto Sans Bengali pairing.</p>
+          </article>
+          <article class="card" data-filter-item="manual">
+            <span class="tag">Syllabus</span>
+            <h3>B.Sc. in MCT Full Course Outline</h3>
+            <p>Complete 4-year credit distribution across core multimedia, programming, and capstone project tracks.</p>
+          </article>
+          <article class="card" data-filter-item="guide">
+            <span class="tag">Policy</span>
+            <h3>Studio &amp; Equipment Booking Rules</h3>
+            <p>Guidelines for reserving the Motion Capture room, camera kits, and VR headsets for coursework.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span data-i18n="footer_copy">&copy; 2026 Department of Multimedia &amp; Creative Technology (MCT), DIU. All rights reserved.</span>
+      <a href="index.html" data-i18n="nav_home">Home</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

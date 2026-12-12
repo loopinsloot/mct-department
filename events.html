@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events &amp; News — Department of MCT | DIU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="dept-brand">
+        <span class="dept-logo">MCT</span>
+        <span>
+          <span class="dept-title" data-i18n="dept_name">Department of MCT</span>
+          <span class="dept-sub" data-i18n="dept_sub">Daffodil International University</span>
+        </span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="academics.html" data-i18n="nav_academics">Academics</a>
+          <a href="events.html" class="active" data-i18n="nav_events">Events &amp; News</a>
+          <a href="resources.html" data-i18n="nav_resources">Resources</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-controls">
+          <button class="ctrl-btn" id="langToggle" type="button">বাংলা</button>
+          <button class="ctrl-btn" id="themeToggle" type="button" aria-pressed="false">☾ Dark</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Home</a> / <span data-i18n="nav_events">Events &amp; News</span></div>
+        <h1 data-i18n="events_title">Department Events &amp; News</h1>
+        <p class="lead" data-i18n="events_desc">Stay updated with MCT workshops, lab showcases, hackathons, and official notices.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-row" role="tablist" aria-label="Filter events and news">
+          <button class="filter-btn active" data-filter-btn="all" type="button">All Updates</button>
+          <button class="filter-btn" data-filter-btn="event" type="button">Events</button>
+          <button class="filter-btn" data-filter-btn="workshop" type="button">Workshops</button>
+          <button class="filter-btn" data-filter-btn="notice" type="button">Notices</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-filter-item="event">
+            <span class="tag">Event · Dec 2026</span>
+            <h3>MCT Creative Tech Expo 2026</h3>
+            <p>Batch 37 students present interactive Three.js portfolios, AI browser games, and Bangla-first web hubs at DIU Auditorium.</p>
+          </article>
+
+          <article class="card" data-filter-item="workshop">
+            <span class="tag">Workshop · Hands-On</span>
+            <h3>Real-Time 3D on the Web with Three.js</h3>
+            <p>Two-day intensive lab session covering WebGL shaders, responsive canvases, and interactive camera rigging.</p>
+          </article>
+
+          <article class="card" data-filter-item="notice">
+            <span class="tag">Official Notice</span>
+            <h3>Summer 2026 Lab Final Schedule</h3>
+            <p>Course 0613-228 Web Engineering Lab Final projects and viva evaluations take place in MCT Lab 2.</p>
+          </article>
+
+          <article class="card" data-filter-item="event">
+            <span class="tag">Competition</span>
+            <h3>DIU Game Jam — AI Edition</h3>
+            <p>24-hour game development sprint challenging teams to build adaptive browser games using HTML5 Canvas and JS.</p>
+          </article>
+
+          <article class="card" data-filter-item="workshop">
+            <span class="tag">Workshop · Design</span>
+            <h3>Accessible UI &amp; Bilingual Web Design</h3>
+            <p>Practical guide on WCAG AA contrast, Dark Mode tokens, and Bangla typography pairing with Noto Sans Bengali.</p>
+          </article>
+
+          <article class="card" data-filter-item="notice">
+            <span class="tag">Notice · Advising</span>
+            <h3>Fall Registration &amp; Lab Clearance</h3>
+            <p>Students are requested to submit final lab repositories and complete advising before the term deadline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span data-i18n="footer_copy">&copy; 2026 Department of Multimedia &amp; Creative Technology (MCT), DIU. All rights reserved.</span>
+      <a href="index.html" data-i18n="nav_home">Home</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

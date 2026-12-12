@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academics — Department of MCT | DIU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="dept-brand">
+        <span class="dept-logo">MCT</span>
+        <span>
+          <span class="dept-title" data-i18n="dept_name">Department of MCT</span>
+          <span class="dept-sub" data-i18n="dept_sub">Daffodil International University</span>
+        </span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="academics.html" class="active" data-i18n="nav_academics">Academics</a>
+          <a href="events.html" data-i18n="nav_events">Events &amp; News</a>
+          <a href="resources.html" data-i18n="nav_resources">Resources</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-controls">
+          <button class="ctrl-btn" id="langToggle" type="button">বাংলা</button>
+          <button class="ctrl-btn" id="themeToggle" type="button" aria-pressed="false">☾ Dark</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Home</a> / <span data-i18n="nav_academics">Academics</span></div>
+        <h1 data-i18n="acad_title">Academic Programs &amp; Curriculum</h1>
+        <p class="lead" data-i18n="acad_desc">Structured B.Sc. in Multimedia &amp; Creative Technology combining artistic foundations with software engineering.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Core Courses</h2>
+        <p class="section-desc">Key technical and creative courses offered across Levels 1–4.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Course Code</th>
+                <th>Course Title</th>
+                <th>Level / Term</th>
+                <th>Credits</th>
+                <th>Focus Area</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0613-228</td>
+                <td>Web Engineering Lab</td>
+                <td>Level 2 · Term 3</td>
+                <td>1.5</td>
+                <td>HTML5, CSS3, JS, Three.js, WordPress</td>
+              </tr>
+              <tr>
+                <td>0613-227</td>
+                <td>Web Engineering</td>
+                <td>Level 2 · Term 3</td>
+                <td>3.0</td>
+                <td>Web Architecture, UI/UX, APIs</td>
+              </tr>
+              <tr>
+                <td>0613-311</td>
+                <td>3D Modeling &amp; Animation</td>
+                <td>Level 3 · Term 1</td>
+                <td>3.0</td>
+                <td>Blender, Rigging, Texturing</td>
+              </tr>
+              <tr>
+                <td>0613-325</td>
+                <td>Game Design &amp; Interactive AI</td>
+                <td>Level 3 · Term 2</td>
+                <td>3.0</td>
+                <td>Unity, C#, Intelligent Agents</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Specialized Facilities &amp; Faculty Tracks</h2>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Lab 01</span>
+            <h3>Web &amp; Interactive Graphics Lab</h3>
+            <p>High-refresh workstations equipped for Three.js, WebGL, React, and full-stack prototyping.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Lab 02</span>
+            <h3>Motion Capture &amp; 3D Studio</h3>
+            <p>Dedicated optical tracking space and GPU render nodes for character animation and VFX.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Lab 03</span>
+            <h3>AR/VR &amp; Game Testing Arena</h3>
+            <p>VR headsets, spatial audio setups, and multi-platform testing rigs for student game builds.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span data-i18n="footer_copy">&copy; 2026 Department of Multimedia &amp; Creative Technology (MCT), DIU. All rights reserved.</span>
+      <a href="index.html" data-i18n="nav_home">Home</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

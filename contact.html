@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Department of MCT | DIU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="dept-brand">
+        <span class="dept-logo">MCT</span>
+        <span>
+          <span class="dept-title" data-i18n="dept_name">Department of MCT</span>
+          <span class="dept-sub" data-i18n="dept_sub">Daffodil International University</span>
+        </span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="academics.html" data-i18n="nav_academics">Academics</a>
+          <a href="events.html" data-i18n="nav_events">Events &amp; News</a>
+          <a href="resources.html" data-i18n="nav_resources">Resources</a>
+          <a href="contact.html" class="active" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-controls">
+          <button class="ctrl-btn" id="langToggle" type="button">বাংলা</button>
+          <button class="ctrl-btn" id="themeToggle" type="button" aria-pressed="false">☾ Dark</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Home</a> / <span data-i18n="nav_contact">Contact</span></div>
+        <h1 data-i18n="contact_title">Contact &amp; Departmental Desk</h1>
+        <p class="lead" data-i18n="contact_desc">Reach the MCT Departmental Office at Daffodil Smart City for admissions, advising, or collaborations.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Departmental Office</h3>
+          <p><strong>Campus:</strong> Daffodil Smart City, Birulia, Savar, Dhaka-1216</p>
+          <p style="margin-top:0.5rem;"><strong>Building:</strong> Knowledge Tower, Level 4 (MCT Wing)</p>
+          <p style="margin-top:0.5rem;"><strong>Email:</strong> mctoffice@diu.edu.bd</p>
+          <p style="margin-top:0.5rem;"><strong>Office Hours:</strong> Sunday – Thursday, 9:00 AM – 4:30 PM</p>
+        </div>
+
+        <form class="form-card" id="deptContactForm">
+          <h3>Send an Inquiry</h3>
+          <div class="form-group">
+            <label for="inqName">Your Name</label>
+            <input type="text" id="inqName" required placeholder="Student or visitor name" />
+          </div>
+          <div class="form-group">
+            <label for="inqEmail">Email</label>
+            <input type="email" id="inqEmail" required placeholder="name@diu.edu.bd" />
+          </div>
+          <div class="form-group">
+            <label for="inqTopic">Topic</label>
+            <select id="inqTopic">
+              <option>Academic Advising</option>
+              <option>Lab &amp; Studio Access</option>
+              <option>Admission Information</option>
+              <option>Event Collaboration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inqMessage">Message</label>
+            <textarea id="inqMessage" rows="3" required placeholder="Write your question..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          <p id="deptFormFeedback" role="status" aria-live="polite" style="margin-top:0.75rem;color:var(--primary);font-weight:600;"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span data-i18n="footer_copy">&copy; 2026 Department of Multimedia &amp; Creative Technology (MCT), DIU. All rights reserved.</span>
+      <a href="index.html" data-i18n="nav_home">Home</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
